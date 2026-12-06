@@ -11,6 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\ClassLibrary1\Uniaraxa.Infra.csproj" />
     <ProjectReference Include="..\Uniaraxa.Service\Uniaraxa.Service.csproj" />
   </ItemGroup>
 
